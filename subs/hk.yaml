@@ -1,24 +1,11 @@
 proxies:
-- name: 🇭🇰_香港 (2)
-  type: vless
-  server: 191.223.39.205
-  port: 443
-  udp: true
-  uuid: 3bb54318-f582-4f94-a311-6ee28c8f137b
-  network: tcp
-  tls: true
-  servername: www.17173.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-- name: 🇭🇰_香港 (5)
+- name: '🇭🇰 香港 | HKG #1'
   type: ss
-  server: 43.154.98.199
-  port: 18888
+  server: 151.247.44.9
+  port: 19999
   udp: true
-  cipher: chacha20-ietf-poly1305
-  password: 4b6bc6ca5a8dc860
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇭🇰_香港
   type: vmess
   server: 151.247.44.8
@@ -30,7 +17,7 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: 🇭🇰_香港 (8)
+- name: 🇭🇰_香港 (2)
   type: vmess
   server: 151.247.44.17
   port: 1270
@@ -41,6 +28,18 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
+- name: '🏳[www.v2nodes.com] ss- #2'
+  type: ss
+  server: 47.242.116.137
+  port: 10612
+  udp: true
+  cipher: aes-256-gcm
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+- name: HK - zhuhai.uk
+  type: socks5
+  server: 8.210.157.145
+  port: 6666
+  udp: true
 - name: '🇭🇰[www.v2nodes.com] vless-HK #1'
   type: vless
   server: 43.159.4.43
@@ -54,13 +53,6 @@ proxies:
     path: /fp=chrome
     headers:
       Host: senflarelink-node-d0tqfk.pages.dev
-- name: '🇭🇰 香港 | HKG #1'
-  type: ss
-  server: 151.247.44.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 香港2|@ripaojiedian
   type: vless
   server: 151.247.44.7
@@ -71,13 +63,11 @@ proxies:
   tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision
-- name: '🏳[www.v2nodes.com] ss- #2'
-  type: ss
-  server: 47.242.116.137
-  port: 10612
+- name: KR - zhuhai.uk 02
+  type: anytls
+  server: h1.woyaosongwaimai.top
+  port: 55014
   udp: true
-  cipher: aes-256-gcm
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
 - name: 🇬🇧_英国
   type: vless
   server: us10.h1cloud.net
@@ -90,11 +80,6 @@ proxies:
   reality-opts:
     public-key: thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0
     short-id: d5f229ca5b84385c
-- name: KR - zhuhai.uk
-  type: anytls
-  server: h1.woyaosongwaimai.top
-  port: 55014
-  udp: true
 - name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
   type: ss
   server: 38.207.142.92

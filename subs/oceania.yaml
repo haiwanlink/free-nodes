@@ -13,30 +13,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇨_塞舌尔
-  type: vless
-  server: 196.242.10.27
-  port: 443
-  udp: true
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  network: tcp
-  tls: true
-  servername: 8d3887t.nl25.h1clayd.shop
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-- name: 🇸🇨_塞舌尔
-  type: vless
-  server: 196.242.10.27
-  port: 443
-  udp: true
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  network: tcp
-  tls: true
-  servername: 8d3887t.nl25.h1clayd.shop
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
 - name: 未知 VLESS-18 | free-nodes
   type: vless
   server: 196.242.10.64

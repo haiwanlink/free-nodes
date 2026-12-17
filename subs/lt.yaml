@@ -1,4 +1,9 @@
 proxies:
+- name: LT - zhuhai.uk
+  type: http
+  server: 89.124.11.9
+  port: 443
+  udp: true
 - name: 未知 VLESS-20 | free-nodes
   type: vless
   server: 89.40.1.66
@@ -11,13 +16,3 @@ proxies:
   reality-opts:
     public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
     short-id: 5a315c38f545398e
-- name: 🇱🇹_立陶宛
-  type: vless
-  server: lt.google-service765.com
-  port: 443
-  udp: true
-  uuid: 7eea7347-c6dc-41e0-bf10-8dd0f750984e
-  network: tcp
-  tls: true
-  servername: lt.google-service765.com
-  flow: xtls-rprx-vision

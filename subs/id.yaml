@@ -1,6 +1,0 @@
-proxies:
-- name: ID - zhuhai.uk
-  type: http
-  server: 178.248.73.58
-  port: 443
-  udp: true

@@ -6,6 +6,13 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇼_台湾 (2)
+  type: ss
+  server: 136.176.200.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇼 台湾4|@ripaojiedian
   type: vmess
   server: 136.176.200.6
@@ -30,6 +37,19 @@ proxies:
     path: /fp=chrome
     headers:
       Host: senflarelink-node-p46avr.pages.dev
+- name: TW - zhuhai.uk 02
+  type: http
+  server: tw4-cdn-route.couldflare-cdn.com
+  port: 443
+  udp: true
+- name: 台湾1|@ripaojiedian
+  type: trojan
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  udp: true
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
 - name: TW TROJAN-29 | free-nodes
   type: trojan
   server: zephyr-tw2.bpca2026.top
@@ -43,19 +63,11 @@ proxies:
     path: /images
     headers:
       Host: zephyr-tw2.bpca2026.top
-- name: 台湾1|@ripaojiedian
+- name: TW - zhuhai.uk 03
   type: trojan
-  server: zhilegelian444.bpca2026.top
-  port: 443
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
   udp: true
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-- name: 🇹🇼_台湾 (3)
-  type: trojan
-  server: a04.taipeicitygovernment.com.ua
-  port: 3462
-  udp: true
-  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
-  sni: 45.32.28.232
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true

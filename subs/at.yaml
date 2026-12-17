@@ -1,11 +1,11 @@
 proxies:
-- name: 🇦🇹[www.v2nodes.com] ss-AT-1614...
+- name: 🇦🇹_奥地利
   type: ss
-  server: 152.53.1.57
-  port: 8388
+  server: 154.47.19.43
+  port: 19999
   udp: true
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇹 奥地利 | AUT
   type: vmess
   server: 154.47.19.45
@@ -17,15 +17,10 @@ proxies:
   network: tcp
   tls: true
   servername: ''
-- name: 🇦🇹_奥地利
-  type: vless
-  server: 45.88.183.55
-  port: 443
+- name: 🇦🇹[www.v2nodes.com] ss-AT-1614...
+  type: ss
+  server: 152.53.1.57
+  port: 8388
   udp: true
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  network: tcp
-  tls: true
-  servername: bdc5a0t.lt3.h1clayd.click
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx

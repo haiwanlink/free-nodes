@@ -1,4 +1,14 @@
 proxies:
+- name: 🇸🇪SE_1|1.3MB/s
+  type: vless
+  server: 136.148.219.215
+  port: 443
+  udp: true
+  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
+  network: tcp
+  tls: true
+  servername: samtalsrum.mooo.com
+  flow: xtls-rprx-vision-udp443
 - name: 🇸🇪 瑞典 | SWE
   type: vless
   server: 194.45.47.7
@@ -12,25 +22,6 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #3'
-  type: vless
-  server: 138.124.86.230
-  port: 48115
-  udp: true
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  network: grpc
-  tls: true
-  servername: 138-124-86-230.sslip.io
-- name: 🇸🇪SE_1|1.3MB/s
-  type: vless
-  server: 136.148.219.215
-  port: 443
-  udp: true
-  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
-  network: tcp
-  tls: true
-  servername: samtalsrum.mooo.com
-  flow: xtls-rprx-vision-udp443
 - name: 未知 VLESS-10 | free-nodes
   type: vless
   server: 177.3.209.36
@@ -51,28 +42,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇪_阿拉伯联合酋长国 (4)
-  type: vmess
-  server: 151.247.88.87
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇦🇪_阿拉伯联合酋长国 (5)
-  type: vmess
-  server: 151.247.88.8
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
 - name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
   type: ss
   server: 138.199.55.243
@@ -80,7 +49,7 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇪_阿拉伯联合酋长国 (3)
+- name: 🇦🇪_阿拉伯联合酋长国 (2)
   type: vmess
   server: 151.247.88.44
   port: 1270
@@ -91,7 +60,28 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: 🇳🇱_荷兰 (2)
+- name: 🇸🇪_瑞典 (2)
+  type: ss
+  server: 45.159.13.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #3'
+  type: vless
+  server: 138.124.86.230
+  port: 48115
+  udp: true
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  network: grpc
+  tls: true
+  servername: 138-124-86-230.sslip.io
+- name: SE - zhuhai.uk
+  type: http
+  server: 77.221.136.60
+  port: 8443
+  udp: true
+- name: 🇬🇧_英国 (3)
   type: vless
   server: fi12.h1cloud.net
   port: 25346
@@ -104,16 +94,3 @@ proxies:
   reality-opts:
     public-key: 9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w
     short-id: f4b172a5760c2a5a
-- name: 🇺🇸_美国 (10)
-  type: vless
-  server: 150.241.87.52
-  port: 443
-  udp: true
-  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
-  network: tcp
-  tls: true
-  servername: pl.galacticworld.online
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
-    short-id: ''

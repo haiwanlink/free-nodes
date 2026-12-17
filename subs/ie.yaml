@@ -10,7 +10,7 @@ proxies:
   network: tcp
   tls: true
   servername: ''
-- name: 🇮🇪_爱尔兰 (2)
+- name: 🇮🇪_爱尔兰
   type: ss
   server: 54.247.229.87
   port: 443

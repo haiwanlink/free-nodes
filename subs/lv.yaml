@@ -9,7 +9,7 @@ proxies:
   tls: true
   servername: iok.yunn.me
   ws-opts:
-    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+    path: /
     headers:
       Host: iok.yunn.me
 - name: 🇮🇪[www.v2nodes.com] vless-IE-1...
