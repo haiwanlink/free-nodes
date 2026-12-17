@@ -1,4 +1,26 @@
 proxies:
+- name: 🇧🇪_比利时 (5)
+  type: vmess
+  server: 82.152.192.38
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇧🇪_比利时
+  type: vmess
+  server: 82.152.192.233
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
 - name: 🇧🇪_比利时 (3)
   type: vmess
   server: 82.152.192.64
@@ -21,6 +43,16 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
+- name: '🇧🇪 比利时 | BEL #1'
+  type: vless
+  server: 82.152.192.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
 - name: 🇧🇪_比利时 (4)
   type: vmess
   server: 82.152.192.161
@@ -32,25 +64,16 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: 🇧🇪_比利时
-  type: vmess
-  server: 82.152.192.233
-  port: 1270
+- name: 🇧🇪 比利时 | BEL
+  type: vless
+  server: 82.152.192.30
+  port: 52014
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
-  servername: xmfhlpy.com
-- name: 🇧🇪_比利时 (5)
-  type: vmess
-  server: 82.152.192.38
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5

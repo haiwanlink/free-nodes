@@ -12,6 +12,15 @@ proxies:
     path: /?ed=2560
     headers:
       Host: 1.proxy2.us.ci.
+- name: 🇪🇪[www.v2nodes.com] vless-EE-1...
+  type: vless
+  server: 79.182.72.1
+  port: 443
+  udp: true
+  uuid: 63752397-93b6-4508-960e-d02af372e220
+  network: tcp
+  tls: true
+  servername: 4d4f0et.ee5.safetunn.shop
 - name: 🇪🇪_爱沙尼亚 (7)
   type: vless
   server: 79.182.72.116

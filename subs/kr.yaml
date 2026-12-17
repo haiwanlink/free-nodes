@@ -1,16 +1,29 @@
 proxies:
-- name: 🇰🇷_韩国 (3)
-  type: trojan
-  server: 01a.seoulcityhall.com.ua
-  port: 2051
+- name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
+  type: vless
+  server: 152.69.226.63
+  port: 25555
   udp: true
-  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
-  sni: 45.32.28.232
-  skip-cert-verify: true
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  tls: false
+  servername: ''
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
 - name: 🇰🇷_韩国 (2)
   type: trojan
   server: 02a.seoulcitygovernment.com.ua
   port: 2050
+  udp: true
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  sni: 45.32.28.232
+  skip-cert-verify: true
+- name: 🇰🇷_韩国 (3)
+  type: trojan
+  server: 01a.seoulcityhall.com.ua
+  port: 2051
   udp: true
   password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
   sni: 45.32.28.232

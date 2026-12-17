@@ -12,6 +12,15 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
+- name: 🇵🇱[www.v2nodes.com] vless-PL-1...
+  type: vless
+  server: 144.31.171.12
+  port: 443
+  udp: true
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  network: tcp
+  tls: true
+  servername: ''
 - name: 🇵🇱_波兰 (8)
   type: vless
   server: 199.19.77.87
@@ -44,6 +53,19 @@ proxies:
   reality-opts:
     public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
     short-id: 3c32e1d148f1b29c
+- name: 未知 VLESS-44 | free-nodes
+  type: vless
+  server: media-pl2.starmy.store
+  port: 443
+  udp: true
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  network: tcp
+  tls: true
+  servername: pl2.nfnpx.online
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
 - name: 🇵🇱_波兰 (2)
   type: vless
   server: 199.19.77.70

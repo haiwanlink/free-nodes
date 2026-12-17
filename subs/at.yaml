@@ -1,4 +1,22 @@
 proxies:
+- name: 🇦🇹[www.v2nodes.com] ss-AT-1614...
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+- name: 🇦🇹 奥地利 | AUT
+  type: vmess
+  server: 154.47.19.45
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: ''
 - name: 🇦🇹_奥地利
   type: vless
   server: 45.88.183.55

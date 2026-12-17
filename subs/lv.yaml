@@ -12,3 +12,13 @@ proxies:
     path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
     headers:
       Host: iok.yunn.me
+- name: 🇮🇪[www.v2nodes.com] vless-IE-1...
+  type: vless
+  server: 94.183.234.245
+  port: 443
+  udp: true
+  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
+  network: tcp
+  tls: true
+  servername: www.bing.com
+  flow: xtls-rprx-vision

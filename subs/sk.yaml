@@ -1,0 +1,12 @@
+proxies:
+- name: 🇸🇰 斯洛伐克 | SVK
+  type: vmess
+  server: 217.79.119.67
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: ''

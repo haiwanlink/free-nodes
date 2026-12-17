@@ -1,6 +1,38 @@
 proxies:
+- name: '🇪🇸 西班牙 | ESP #1'
+  type: ss
+  server: 93.177.115.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸 西班牙 | ESP
+  type: ss
+  server: 93.177.115.81
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: ES - zhuhai.uk
   type: http
   server: 80.24.34.107
   port: 8090
   udp: true
+- name: 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  type: ss
+  server: 108.181.121.170
+  port: 443
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+- name: 🇪🇸 西班牙 | ESP
+  type: vmess
+  server: 151.247.78.24
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: ''
