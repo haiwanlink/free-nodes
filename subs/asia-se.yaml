@@ -1,83 +1,7 @@
 proxies:
-- name: 🇸🇬 16@exclavevpn
-  type: hysteria2
-  server: 66.42.62.253
-  port: 443
-  udp: true
-  password: ''
-  sni: www.cloudflare.com
-  skip-cert-verify: true
-- name: 🇻🇳[www.v2nodes.com] ss-VN-1625...
-  type: ss
-  server: 123.31.38.177
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬_新加坡 (16)
-  type: vless
-  server: 107.149.188.211
-  port: 443
-  udp: true
-  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
-  network: tcp
-  tls: true
-  servername: www.17173.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: d775f62d2182fd20
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
-  type: vless
-  server: 5.34.177.164
-  port: 443
-  udp: true
-  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
-  network: tcp
-  tls: false
-  servername: ''
-- name: 🇲🇾[www.v2nodes.com] trojan-MY-...
-  type: trojan
-  server: 47.250.84.25
-  port: 443
-  udp: true
-  password: 5931134d1cde66bf83a54acdfebe7ab2
-  sni: ''
-  skip-cert-verify: true
-- name: 🇸🇬_新加坡 (15)
-  type: ss
-  server: 43.160.157.206
-  port: 18888
-  udp: true
-  cipher: chacha20-ietf-poly1305
-  password: 4b6bc6ca5a8dc860
-- name: 🇸🇬_新加坡
+- name: 🇸🇬_新加坡 (6)
   type: vmess
-  server: 178.83.114.62
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇸🇬_新加坡 (2)
-  type: vless
-  server: 66.90.116.78
-  port: 443
-  udp: true
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
-    short-id: e148f71a25c7f167
-- name: 🇸🇬_新加坡 (3)
-  type: vmess
-  server: 178.83.114.26
+  server: 178.83.114.116
   port: 1270
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -108,28 +32,6 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: 🇸🇬_新加坡 (6)
-  type: vmess
-  server: 178.83.114.116
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇸🇬_新加坡 (7)
-  type: vmess
-  server: 178.83.114.105
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
 - name: 🇸🇬_新加坡 (8)
   type: vmess
   server: 178.83.114.78
@@ -152,29 +54,46 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: 美国+麻省理工学院
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
+- name: 🇸🇬_新加坡 (15)
+  type: ss
+  server: 43.160.157.206
+  port: 18888
   udp: true
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  network: ws
-  tls: false
-  servername: aisplay.ais.co.th
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
-- name: TH - zhuhai.uk 02
-  type: socks5
-  server: 168.222.8.4
-  port: 42000
+  cipher: chacha20-ietf-poly1305
+  password: 4b6bc6ca5a8dc860
+- name: 🇸🇬_新加坡
+  type: vmess
+  server: 178.83.114.62
+  port: 1270
   udp: true
-- name: ID - zhuhai.uk
-  type: http
-  server: 178.248.73.58
-  port: 443
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇸🇬_新加坡 (3)
+  type: vmess
+  server: 178.83.114.26
+  port: 1270
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇸🇬_新加坡 (7)
+  type: vmess
+  server: 178.83.114.105
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
 - name: 🇸🇬_新加坡 (14)
   type: ss
   server: 43.160.158.197
@@ -182,94 +101,44 @@ proxies:
   udp: true
   cipher: chacha20-ietf-poly1305
   password: 4b6bc6ca5a8dc860
-- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  type: ss
-  server: 149.88.107.74
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇻🇳[www.v2nodes.com] vless-VN-1... #1'
-  type: vless
-  server: 150.95.109.109
-  port: 2086
-  udp: true
-  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
-  network: tcp
-  tls: false
-  servername: ''
-- name: 🇲🇾[www.v2nodes.com] ss-MY-1625...
-  type: ss
-  server: 152.233.3.33
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  type: ss
-  server: 149.88.107.47
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: TH - zhuhai.uk
-  type: socks5
-  server: 82.47.152.151
-  port: 42000
-  udp: true
-- name: SG VLESS-61 | free-nodes
-  type: vless
-  server: 43.163.112.174
-  port: 443
-  udp: true
-  uuid: 0dedd47d-47b9-4ed1-9c9f-cbeecad57a68
-  network: tcp
-  tls: true
-  servername: www.cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: mXQudYHNu0pebcdk1_qn-UgcmwhjaV7y9UrYu3HX7Rg
-    short-id: 0123456789abcdef
-- name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  type: ss
-  server: 149.88.106.74
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: SG - zhuhai.uk
   type: http
   server: 154.26.138.236
   port: 443
   udp: true
-- name: 🇸🇬[www.v2nodes.com] vless-SG-1...
+- name: 🇸🇬_新加坡 (2)
   type: vless
-  server: 163.128.99.186
+  server: 66.90.116.78
   port: 443
   udp: true
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
   network: tcp
-  tls: false
-  servername: ''
-- name: 🇻🇳[www.v2nodes.com] vless-VN-1...
-  type: vless
-  server: kir3.crackerbinam.org
-  port: 56026
+  tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+- name: ID - zhuhai.uk
+  type: http
+  server: 178.248.73.58
+  port: 443
   udp: true
-  uuid: a1f0cbb8-c74a-4c27-b881-7b14d96aece1
-  network: tcp
-  tls: false
-  servername: ''
-- name: '🏳[www.v2nodes.com] vless- #5'
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
+- name: TH - zhuhai.uk
+  type: socks5
+  server: 82.47.152.151
+  port: 42000
   udp: true
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  network: ws
-  tls: false
-  servername: ds6fb3q8fg3nh.cloudfront.net
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
+- name: TH - zhuhai.uk 02
+  type: socks5
+  server: 168.222.8.4
+  port: 42000
+  udp: true
+- name: HK - zhuhai.uk 01
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27120
+  udp: true
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  sni: www.biliimg.com
+  skip-cert-verify: true

@@ -1,97 +1,11 @@
 proxies:
-- name: 🇫🇷_法国
-  type: ss
-  server: 35.180.110.14
-  port: 443
-  udp: true
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-- name: FR - zhuhai.uk
-  type: http
-  server: 82.64.255.151
-  port: 443
-  udp: true
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
-  type: vless
-  server: ov-france1.09vpn.com
-  port: 80
-  udp: true
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
-  network: ws
-  tls: false
-  servername: ov-france1.09vpn.com
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-france1.09vpn.com
-- name: '🇺🇸[www.v2nodes.com] vless-US-1... #1'
-  type: vless
-  server: 185.16.110.62
-  port: 443
-  udp: true
-  uuid: b538377e-c372-414d-bd02-becfed21852f
-  network: tcp
-  tls: false
-  servername: ''
-- name: 🇫🇷 法国 | FRA 2
-  type: vmess
-  server: 91.134.35.39
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 | FRA 3
-  type: vmess
-  server: 91.134.35.106
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 | FRA
-  type: vmess
-  server: 91.134.54.237
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 | FRA
-  type: vless
-  server: 167.17.64.188
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇫🇷 法国 | FRA
-  type: vmess
-  server: 172.99.189.60
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: ''
 - name: FR - zhuhai.uk 02
   type: http
   server: 87.98.174.157
   port: 6103
+  udp: true
+- name: FR - zhuhai.uk
+  type: http
+  server: 82.64.255.151
+  port: 443
   udp: true

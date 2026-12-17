@@ -1,4 +1,11 @@
 proxies:
+- name: 🇭🇰_香港 (5)
+  type: ss
+  server: 43.154.98.199
+  port: 18888
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: 4b6bc6ca5a8dc860
 - name: 🇭🇰_香港 (8)
   type: vmess
   server: 151.247.44.17
@@ -10,20 +17,12 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: HK HY2-38 | free-nodes
-  type: hysteria2
-  server: 45.196.221.231
-  port: 50568
-  udp: true
-  password: ''
-  sni: iosapps.itunes.apple.com
-  skip-cert-verify: true
-- name: 🇭🇰_香港 (7)
+- name: 🇭🇰_香港 (2)
   type: vless
-  server: 191.223.39.67
+  server: 191.223.39.205
   port: 443
   udp: true
-  uuid: a25b0086-cb45-4dd0-a027-c06ff5e8ca76
+  uuid: 3bb54318-f582-4f94-a311-6ee28c8f137b
   network: tcp
   tls: true
   servername: www.17173.com
@@ -42,6 +41,11 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
+- name: KR - zhuhai.uk
+  type: anytls
+  server: h1.woyaosongwaimai.top
+  port: 55014
+  udp: true
 - name: 🇬🇧_英国
   type: vless
   server: us10.h1cloud.net
@@ -54,33 +58,3 @@ proxies:
   reality-opts:
     public-key: thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0
     short-id: d5f229ca5b84385c
-- name: HK VLESS-59 | free-nodes
-  type: vless
-  server: 152.175.6.229
-  port: 31884
-  udp: true
-  uuid: e9a8144e-5237-488a-afb1-9ca3d8d54c80
-  network: tcp
-  tls: true
-  servername: hk010.zestapp778.com
-- name: HK HY2-28 | free-nodes
-  type: hysteria2
-  server: 45.196.221.231
-  port: 52891
-  udp: true
-  password: ''
-  sni: iosapps.itunes.apple.com
-  skip-cert-verify: true
-- name: HK HY2-30 | free-nodes
-  type: hysteria2
-  server: 45.196.221.231
-  port: 51463
-  udp: true
-  password: ''
-  sni: iosapps.itunes.apple.com
-  skip-cert-verify: true
-- name: KR - zhuhai.uk
-  type: anytls
-  server: h1.woyaosongwaimai.top
-  port: 55014
-  udp: true

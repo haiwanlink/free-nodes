@@ -27,16 +27,3 @@ proxies:
   password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
   sni: 45.32.28.232
   skip-cert-verify: true
-- name: 🇹🇼[www.v2nodes.com] vless-TW-3...
-  type: vless
-  server: 140.115.53.51
-  port: 443
-  udp: true
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-  network: ws
-  tls: true
-  servername: senflarelink-node-p46avr.pages.dev
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: senflarelink-node-p46avr.pages.dev

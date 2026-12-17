@@ -1,0 +1,14 @@
+proxies:
+- name: 🇹🇷_土耳其
+  type: vless
+  server: 77.92.157.140
+  port: 443
+  udp: true
+  uuid: 07d78cd3-611b-45d9-a6fe-f167f4376940
+  network: tcp
+  tls: true
+  servername: wwwqa.microsoft.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck
+    short-id: 69b5e8164bb0a4

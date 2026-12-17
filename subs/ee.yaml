@@ -1,25 +1,4 @@
 proxies:
-- name: 🇪🇪_爱沙尼亚 (7)
-  type: vless
-  server: 79.182.72.116
-  port: 443
-  udp: true
-  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
-  network: tcp
-  tls: true
-  servername: 4cbbbbt.nl28.hopnode.icu
-  reality-opts:
-    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
-    short-id: fa70d1e471ada5da
-- name: 🇪🇪[www.v2nodes.com] vless-EE-1...
-  type: vless
-  server: 79.182.72.1
-  port: 443
-  udp: true
-  uuid: 63752397-93b6-4508-960e-d02af372e220
-  network: tcp
-  tls: true
-  servername: 4d4f0et.ee5.safetunn.shop
 - name: 🇪🇪_爱沙尼亚 (2)
   type: vless
   server: 5.45.119.170
@@ -33,6 +12,18 @@ proxies:
     path: /?ed=2560
     headers:
       Host: 1.proxy2.us.ci.
+- name: 🇪🇪_爱沙尼亚 (7)
+  type: vless
+  server: 79.182.72.116
+  port: 443
+  udp: true
+  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
+  network: tcp
+  tls: true
+  servername: 4cbbbbt.nl28.hopnode.icu
+  reality-opts:
+    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
+    short-id: fa70d1e471ada5da
 - name: 🇪🇪_爱沙尼亚
   type: vless
   server: 79.182.72.146
