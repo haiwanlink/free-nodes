@@ -1,0 +1,11 @@
+proxies:
+- name: TH - zhuhai.uk 02
+  type: socks5
+  server: 168.222.8.4
+  port: 42000
+  udp: true
+- name: TH - zhuhai.uk
+  type: socks5
+  server: 82.47.152.151
+  port: 42000
+  udp: true

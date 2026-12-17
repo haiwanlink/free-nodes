@@ -1,0 +1,86 @@
+proxies:
+- name: 🇭🇰_香港 (8)
+  type: vmess
+  server: 151.247.44.17
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: HK HY2-38 | free-nodes
+  type: hysteria2
+  server: 45.196.221.231
+  port: 50568
+  udp: true
+  password: ''
+  sni: iosapps.itunes.apple.com
+  skip-cert-verify: true
+- name: 🇭🇰_香港 (7)
+  type: vless
+  server: 191.223.39.67
+  port: 443
+  udp: true
+  uuid: a25b0086-cb45-4dd0-a027-c06ff5e8ca76
+  network: tcp
+  tls: true
+  servername: www.17173.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+- name: 🇭🇰_香港
+  type: vmess
+  server: 151.247.44.8
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇬🇧_英国
+  type: vless
+  server: us10.h1cloud.net
+  port: 25336
+  udp: true
+  uuid: eb49d7c0-b97f-470a-86eb-323587467980
+  network: grpc
+  tls: true
+  servername: cdn-us.floweb.club
+  reality-opts:
+    public-key: thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0
+    short-id: d5f229ca5b84385c
+- name: HK VLESS-59 | free-nodes
+  type: vless
+  server: 152.175.6.229
+  port: 31884
+  udp: true
+  uuid: e9a8144e-5237-488a-afb1-9ca3d8d54c80
+  network: tcp
+  tls: true
+  servername: hk010.zestapp778.com
+- name: HK HY2-28 | free-nodes
+  type: hysteria2
+  server: 45.196.221.231
+  port: 52891
+  udp: true
+  password: ''
+  sni: iosapps.itunes.apple.com
+  skip-cert-verify: true
+- name: HK HY2-30 | free-nodes
+  type: hysteria2
+  server: 45.196.221.231
+  port: 51463
+  udp: true
+  password: ''
+  sni: iosapps.itunes.apple.com
+  skip-cert-verify: true
+- name: KR - zhuhai.uk
+  type: anytls
+  server: h1.woyaosongwaimai.top
+  port: 55014
+  udp: true

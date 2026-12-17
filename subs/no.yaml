@@ -1,0 +1,14 @@
+proxies:
+- name: 免费VPN：tt.vg/FJOE2Mm
+  type: trojan
+  server: 194.5.98.83
+  port: 8443
+  udp: true
+  password: f426d3c9-fb43-43c0-868b-898dfa451a74
+  sni: likejennie.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: likejennie.pages.dev

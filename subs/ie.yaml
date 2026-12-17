@@ -1,0 +1,33 @@
+proxies:
+- name: 🇮🇪_爱尔兰
+  type: ss
+  server: 108.129.240.236
+  port: 443
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: 🇮🇪_爱尔兰 (3)
+  type: ss
+  server: 52.215.77.131
+  port: 443
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: 🇮🇪_爱尔兰 (2)
+  type: ss
+  server: 54.247.229.87
+  port: 443
+  udp: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: 🇮🇪 爱尔兰 | IRL
+  type: vmess
+  server: 149.34.243.244
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com

@@ -1,0 +1,81 @@
+proxies:
+- name: '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
+  type: vless
+  server: 45.92.143.22
+  port: 443
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  network: tcp
+  tls: true
+  servername: 95e489t.pl17.hopnode.icu
+- name: '@B2Hub'
+  type: hysteria2
+  server: 201.24.112.77
+  port: 500
+  udp: true
+  password: ''
+  sni: hy2.milyvpn.com
+  skip-cert-verify: true
+- name: RU VLESS-35 | free-nodes
+  type: vless
+  server: 176.108.249.56
+  port: 443
+  udp: true
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  network: tcp
+  tls: true
+  servername: user-ru24.nfnpx.online
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+- name: 🇷🇺_俄罗斯
+  type: vless
+  server: 80.66.79.158
+  port: 443
+  udp: true
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  network: tcp
+  tls: true
+  servername: 90ac46t.msk1.safetunn.shop
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+    short-id: ec25ece1e3a2ca63
+- name: RU VLESS-45 | free-nodes
+  type: vless
+  server: 5k7bjl.edge-assets.ru
+  port: 443
+  udp: true
+  uuid: 9f0831c9-913f-42b4-aa6b-fe0cd728a152
+  network: xhttp
+  tls: true
+  servername: 5k7bjl.edge-assets.ru
+- name: 未知 VLESS-22 | free-nodes
+  type: vless
+  server: 196.240.4.22
+  port: 443
+  udp: true
+  uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
+  network: xhttp
+  tls: true
+  servername: 4c922a45.ferrin.uk
+- name: FR VLESS-15 | free-nodes
+  type: vless
+  server: 46.8.220.11
+  port: 443
+  udp: true
+  uuid: ca416814-a49f-4994-8558-b0475df6b217
+  network: tcp
+  tls: true
+  servername: tvsportslive.fr
+  reality-opts:
+    public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
+    short-id: 4a6efd81
+- name: FR TROJAN-24 | free-nodes
+  type: trojan
+  server: 159.194.246.98
+  port: 2083
+  udp: true
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: true
