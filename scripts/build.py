@@ -200,11 +200,20 @@ def fetch_source(src):
         if src["fmt"] == "clash":
             nodes = parse_clash(text)
         else:
-            try:
-                dec = b64d(text).decode("utf-8", "replace")
-            except Exception:
+            # 有的源会从 base64 切成明文 URI 列表（ermaozi 就切过）；先看有没有 "://" 再决定要不要解码
+            if "://" in text:
                 dec = text
+            else:
+                try:
+                    dec = b64d(text).decode("utf-8", "replace")
+                except Exception:
+                    dec = text
             nodes = [n for n in (parse_uri(u) for u in dec.splitlines() if u.strip()) if n]
+        if not nodes and not text.strip():
+            return {"name": src["name"], "ok": False, "count": 0, "error": "empty body", "nodes": []}
+        if not nodes:
+            return {"name": src["name"], "ok": False, "count": 0,
+                    "error": "parsed 0 nodes; head=" + text[:80].replace("\n", " "), "nodes": []}
         return {"name": src["name"], "ok": bool(nodes), "count": len(nodes), "error": "", "nodes": nodes}
     except Exception as e:  # noqa: BLE001
         return {"name": src["name"], "ok": False, "count": 0, "error": str(e)[:120], "nodes": []}
