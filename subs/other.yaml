@@ -1,4 +1,22 @@
 proxies:
+- name: 🇲🇩[www.v2nodes.com] ss-MD-1625...
+  type: ss
+  server: 158.173.196.73
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇲_土库曼斯坦
+  type: vmess
+  server: 212.60.154.6
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
 - name: 🇲🇩 摩尔多瓦 | MDA
   type: vless
   server: 158.173.196.80
@@ -12,13 +30,13 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇲🇩[www.v2nodes.com] ss-MD-1625...
+- name: 🇦🇱[www.v2nodes.com] ss-AL-1490...
   type: ss
-  server: 158.173.196.73
-  port: 19999
+  server: 130.49.189.158
+  port: 43558
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
 - name: '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
   type: vless
   server: 196.196.148.227
@@ -28,13 +46,19 @@ proxies:
   network: tcp
   tls: true
   servername: 6d0d3ct.se5.h1clayd.shop
-- name: 🇦🇱[www.v2nodes.com] ss-AL-1490...
-  type: ss
-  server: 130.49.189.158
-  port: 43558
+- name: 🇸🇨_塞舌尔
+  type: vless
+  server: 196.196.148.187
+  port: 443
   udp: true
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  network: tcp
+  tls: true
+  servername: 33999at.de22.hopnode.icu
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+    short-id: 217d9020b82aa769
 - name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
   type: vless
   server: 196.196.148.85

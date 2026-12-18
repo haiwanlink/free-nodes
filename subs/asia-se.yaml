@@ -1,160 +1,34 @@
 proxies:
-- name: 🇸🇬_新加坡 (7)
-  type: vmess
-  server: 178.83.114.105
-  port: 11371
+- name: 🇧🇩_孟加拉国
+  type: ss
+  server: 155.117.215.9
+  port: 19999
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬_新加坡 (3)
+  type: vless
+  server: 178.83.114.34
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
-  servername: xmfhlpy.com
-- name: 🇸🇬_新加坡 (15)
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇸🇬_新加坡 (5)
   type: ss
   server: 158.173.142.9
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  type: ss
-  server: 149.88.107.47
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬_新加坡 (13)
-  type: vmess
-  server: 158.173.142.208
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 16@exclavevpn
-  type: hysteria2
-  server: 66.42.62.253
-  port: 443
-  udp: true
-  password: ''
-  sni: www.cloudflare.com
-  skip-cert-verify: true
-- name: 🇸🇬_新加坡 (3)
-  type: vmess
-  server: 178.83.114.26
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇸🇬_新加坡 (4)
-  type: vmess
-  server: 178.83.114.33
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇸🇬_新加坡 (5)
-  type: vmess
-  server: 178.83.114.71
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇸🇬_新加坡 (6)
-  type: vmess
-  server: 178.83.114.116
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇸🇬_新加坡 (9)
-  type: vmess
-  server: 178.83.114.78
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇸🇬_新加坡 (10)
-  type: vmess
-  server: 178.83.114.107
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
 - name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
   type: ss
   server: 149.88.106.74
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬_新加坡 (8)
-  type: vmess
-  server: 178.83.114.62
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇧🇩_孟加拉国 (2)
-  type: vmess
-  server: 155.117.215.15
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇰🇭_柬埔寨
-  type: ss
-  server: 164.37.216.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇩_孟加拉国 (3)
-  type: ss
-  server: 155.117.215.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇲🇾[www.v2nodes.com] ss-MY-1625...
-  type: ss
-  server: 152.233.3.33
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -166,12 +40,44 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SG - zhuhai.uk 04
-  type: http
-  server: 154.26.138.246
+- name: 🇸🇬_新加坡 (8)
+  type: vless
+  server: 209.97.175.102
   port: 443
   udp: true
-- name: 🇸🇬_新加坡 (14)
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+  network: ws
+  tls: true
+  servername: 1.proxy2.us.ci.
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: 1.proxy2.us.ci.
+- name: 🇸🇬_新加坡 (7)
+  type: vmess
+  server: 158.173.142.208
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇸🇬_新加坡 (11)
+  type: vless
+  server: 178.83.114.88
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇸🇬_新加坡 (6)
   type: ss
   server: 158.173.142.209
   port: 19999
@@ -187,31 +93,29 @@ proxies:
   network: tcp
   tls: false
   servername: ''
-- name: 免费VPN：tt.vg/FJOE2Mm
-  type: vless
-  server: 209.97.175.102
+- name: 🇸🇬 16@exclavevpn
+  type: hysteria2
+  server: 66.42.62.253
   port: 443
   udp: true
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-  network: ws
-  tls: true
-  servername: 1.proxy2.us.ci.
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: 1.proxy2.us.ci.
-- name: SG - zhuhai.uk 05
-  type: http
-  server: 154.26.138.78
-  port: 443
-  udp: true
+  password: ''
+  sni: www.cloudflare.com
+  skip-cert-verify: true
 - name: 🇸🇬_新加坡 (12)
-  type: ss
-  server: 43.160.157.206
-  port: 18888
+  type: hysteria2
+  server: 52.77.222.153
+  port: 10000
   udp: true
-  cipher: chacha20-ietf-poly1305
-  password: 4b6bc6ca5a8dc860
+  password: ''
+  sni: sg-transit-1.nebulacloud.win
+  skip-cert-verify: true
+- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  type: ss
+  server: 149.88.107.47
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇲🇾[www.v2nodes.com] trojan-MY-...
   type: trojan
   server: 47.250.84.25
@@ -221,36 +125,45 @@ proxies:
   sni: ''
   skip-cert-verify: true
 - name: SG - zhuhai.uk
-  type: http
-  server: 154.26.139.14
-  port: 443
+  type: socks5
+  server: 66.80.2.252
+  port: 62000
   udp: true
-- name: 🇧🇩_孟加拉国
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇧🇩_孟加拉国 (4)
+- name: 🇲🇾[www.v2nodes.com] ss-MY-1625...
   type: ss
-  server: 155.117.215.9
+  server: 152.233.3.33
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '@OutlineReleasedKey #7'
+- name: 🇸🇬_新加坡 (2)
   type: hysteria2
-  server: 66.90.116.144
-  port: 443
+  server: 52.77.222.153
+  port: 10000
   udp: true
   password: ''
-  sni: app.streamru30.net
+  sni: sg-transit-1.nebulacloud.win
   skip-cert-verify: true
+- name: 🇲🇾_马来西亚
+  type: vless
+  server: 96.126.190.167
+  port: 8443
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  network: ws
+  tls: true
+  servername: alphefedo7865.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: alphefedo7865.pages.dev
+- name: 🇻🇳_越南
+  type: ss
+  server: 171.244.3.121
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬_新加坡
   type: vless
   server: 66.90.116.78
@@ -264,15 +177,18 @@ proxies:
   reality-opts:
     public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
     short-id: e148f71a25c7f167
-- name: SG - zhuhai.uk 03
-  type: http
-  server: 154.26.138.229
+- name: '@OutlineReleasedKey #7'
+  type: hysteria2
+  server: 66.90.116.144
   port: 443
   udp: true
-- name: TW - zhuhai.uk 02
-  type: anytls
-  server: vv.woyaosongwaimai.top
-  port: 55005
+  password: ''
+  sni: app.streamru30.net
+  skip-cert-verify: true
+- name: VN - zhuhai.uk
+  type: socks5
+  server: 103.184.113.84
+  port: 62000
   udp: true
 - name: 🇻🇳[www.v2nodes.com] vless-VN-1...
   type: vless
@@ -283,29 +199,6 @@ proxies:
   network: tcp
   tls: false
   servername: ''
-- name: SG - zhuhai.uk 02
-  type: http
-  server: 185.250.38.135
-  port: 443
-  udp: true
-- name: 🇹🇭_泰国
-  type: vless
-  server: 103.107.53.42
-  port: 443
-  udp: true
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-  network: ws
-  tls: true
-  servername: iok.yunn.me
-  ws-opts:
-    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
-    headers:
-      Host: iok.yunn.me
-- name: TH - zhuhai.uk
-  type: socks5
-  server: 151.246.108.99
-  port: 42000
-  udp: true
 - name: '🏳[www.v2nodes.com] ss- #7'
   type: ss
   server: 123.31.38.177

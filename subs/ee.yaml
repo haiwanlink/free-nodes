@@ -1,12 +1,5 @@
 proxies:
 - name: 🇪🇪_爱沙尼亚 (2)
-  type: ss
-  server: 5.253.176.70
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇪_爱沙尼亚 (3)
   type: vless
   server: 5.45.119.170
   port: 8443
@@ -21,14 +14,25 @@ proxies:
       Host: 1.proxy2.us.ci.
 - name: 🇪🇪_爱沙尼亚
   type: vless
-  server: 79.182.72.146
+  server: 79.182.72.87
   port: 443
   udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
   network: tcp
   tls: true
-  servername: 6eceedt.tr2.safetunn.shop
-  flow: xtls-rprx-vision
+  servername: 0dbe20t.pl9.pellwick.top
   reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
+    public-key: NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM
+    short-id: a0b179dd8354b7b2
+- name: 🇪🇪_爱沙尼亚 (3)
+  type: vless
+  server: 79.182.72.116
+  port: 443
+  udp: true
+  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
+  network: tcp
+  tls: true
+  servername: 4cbbbbt.nl28.hopnode.icu
+  reality-opts:
+    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
+    short-id: fa70d1e471ada5da

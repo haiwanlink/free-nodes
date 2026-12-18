@@ -1,14 +1,40 @@
 proxies:
-- name: 🇱🇻_拉脱维亚
+- name: 🇱🇻_拉脱维亚 (3)
   type: vless
-  server: 217.60.60.38
-  port: 443
+  server: 31.57.27.38
+  port: 8443
   udp: true
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
   network: ws
   tls: true
-  servername: iok.yunn.me
+  servername: alphefedo7865.pages.dev
   ws-opts:
     path: /
     headers:
-      Host: iok.yunn.me
+      Host: alphefedo7865.pages.dev
+- name: 🇱🇻_拉脱维亚
+  type: vless
+  server: 31.57.26.184
+  port: 8443
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  network: ws
+  tls: true
+  servername: alphefedo7865.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: alphefedo7865.pages.dev
+- name: 🇱🇻_拉脱维亚 (2)
+  type: vless
+  server: 188.215.31.134
+  port: 8443
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  network: ws
+  tls: true
+  servername: alphefedo7865.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: alphefedo7865.pages.dev

@@ -20,19 +20,6 @@ proxies:
   reality-opts:
     public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
     short-id: 4a6efd81
-- name: 🇷🇺_俄罗斯
-  type: vless
-  server: 157.22.192.233
-  port: 443
-  udp: true
-  uuid: 235235d8-698d-4d1e-8174-f81d8ec0991d
-  network: tcp
-  tls: true
-  servername: www.wildberries.ru
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI
-    short-id: 843f1527bf032568
 - name: RU VLESS-45 | free-nodes
   type: vless
   server: 5k7bjl.edge-assets.ru

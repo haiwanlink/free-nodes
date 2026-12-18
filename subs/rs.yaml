@@ -1,5 +1,5 @@
 proxies:
-- name: 🇷🇸 塞尔维亚 | SRB
+- name: 🇷🇸_塞尔维亚
   type: vless
   server: 87.86.210.7
   port: 52014

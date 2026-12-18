@@ -1,4 +1,11 @@
 proxies:
+- name: 🇸🇰_斯洛伐克
+  type: ss
+  server: 217.79.119.67
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇰 斯洛伐克 | SVK
   type: vless
   server: 178.83.150.16
@@ -12,10 +19,3 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇰_斯洛伐克
-  type: ss
-  server: 217.79.119.67
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

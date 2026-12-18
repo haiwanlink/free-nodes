@@ -1,16 +1,4 @@
 proxies:
-- name: 🇬🇧_英国
-  type: vless
-  server: us10.h1cloud.net
-  port: 25336
-  udp: true
-  uuid: eb49d7c0-b97f-470a-86eb-323587467980
-  network: grpc
-  tls: true
-  servername: cdn-us.floweb.club
-  reality-opts:
-    public-key: thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0
-    short-id: d5f229ca5b84385c
 - name: 🇭🇰 香港 | HKG
   type: vless
   server: 191.223.39.92
@@ -31,22 +19,11 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-- name: HK - zhuhai.uk
-  type: socks5
-  server: 47.242.19.215
-  port: 8899
+- name: TW - zhuhai.uk 02
+  type: anytls
+  server: h1.woyaosongwaimai.top
+  port: 55005
   udp: true
-- name: 🇭🇰_香港 (2)
-  type: vmess
-  server: 151.247.44.17
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
 - name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
   type: ss
   server: 151.247.44.9
@@ -65,7 +42,7 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: 香港2|@ripaojiedian
+- name: 🇭🇰_香港
   type: vless
   server: 151.247.44.16
   port: 52014
@@ -75,17 +52,22 @@ proxies:
   tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision
-- name: 🇭🇰_香港
-  type: vmess
-  server: 151.247.44.8
-  port: 1270
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: KR - zhuhai.uk
+  type: anytls
+  server: h1.woyaosongwaimai.top
+  port: 55014
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
+- name: 🇭🇰_香港 (6)
+  type: trojan
+  server: 74.52.13.138
+  port: 29000
+  udp: true
+  password: b719b719-4dfa-43ba-af5b-904df680ee3f
+  sni: www.biliimg.com
+  skip-cert-verify: true
 - name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
   type: ss
   server: 38.207.142.92

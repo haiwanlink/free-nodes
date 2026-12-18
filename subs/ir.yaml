@@ -1,0 +1,14 @@
+proxies:
+- name: DE - zhuhai.uk 01
+  type: vless
+  server: api2.safebridge.ir
+  port: 8443
+  udp: true
+  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+  network: ws
+  tls: true
+  servername: uk.safebridge.ir
+  ws-opts:
+    path: /
+    headers:
+      Host: uk.safebridge.ir
