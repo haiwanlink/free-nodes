@@ -1,14 +1,4 @@
 proxies:
-- name: TH - zhuhai.uk 03
-  type: socks5
-  server: 151.246.90.253
-  port: 42000
-  udp: true
-- name: TH - zhuhai.uk
-  type: socks5
-  server: 104.234.70.82
-  port: 42000
-  udp: true
 - name: 🇹🇭_泰国
   type: vless
   server: 103.107.53.42
@@ -22,13 +12,8 @@ proxies:
     path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
     headers:
       Host: iok.yunn.me
-- name: TH - zhuhai.uk 04
+- name: TH - zhuhai.uk
   type: socks5
-  server: 82.47.154.48
-  port: 42000
-  udp: true
-- name: TH - zhuhai.uk 02
-  type: socks5
-  server: 87.81.70.239
+  server: 151.246.108.99
   port: 42000
   udp: true

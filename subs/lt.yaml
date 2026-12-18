@@ -1,9 +1,4 @@
 proxies:
-- name: LT - zhuhai.uk
-  type: http
-  server: 89.124.11.9
-  port: 443
-  udp: true
 - name: 未知 VLESS-20 | free-nodes
   type: vless
   server: 89.40.1.66

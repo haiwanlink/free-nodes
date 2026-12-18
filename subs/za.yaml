@@ -1,5 +1,5 @@
 proxies:
-- name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+- name: '🏳[www.v2nodes.com] ss- #8'
   type: ss
   server: 102.37.156.224
   port: 443
@@ -13,14 +13,3 @@ proxies:
   udp: true
   cipher: chacha20-ietf-poly1305
   password: Xsy8Ox4yOV3xLlpxtjzs3X
-- name: 🇿🇦 南非 | ZAF
-  type: vmess
-  server: 217.217.207.8
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com

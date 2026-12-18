@@ -1,12 +1,38 @@
 proxies:
-- name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+- name: 🇪🇬 埃及 | EGY
+  type: vless
+  server: 87.83.235.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇪🇬 埃及 | EGY
+  type: vless
+  server: 87.83.235.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '🏳[www.v2nodes.com] ss- #8'
   type: ss
   server: 102.37.156.224
   port: 443
   udp: true
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
-- name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+- name: '🏳[www.v2nodes.com] ss- #8'
   type: ss
   server: 102.37.156.224
   port: 443
@@ -27,25 +53,3 @@ proxies:
   udp: true
   cipher: chacha20-ietf-poly1305
   password: Xsy8Ox4yOV3xLlpxtjzs3X
-- name: 🇿🇦 南非 | ZAF
-  type: vmess
-  server: 217.217.207.8
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇿🇦 南非 | ZAF
-  type: vmess
-  server: 217.217.207.8
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com

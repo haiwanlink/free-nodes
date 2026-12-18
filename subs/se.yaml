@@ -9,42 +9,18 @@ proxies:
   tls: true
   servername: samtalsrum.mooo.com
   flow: xtls-rprx-vision-udp443
-- name: 🇸🇪 瑞典 | SWE
+- name: '🏳[www.v2nodes.com] vless- #3'
   type: vless
-  server: 194.45.47.7
-  port: 52014
+  server: 138.124.86.230
+  port: 48115
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  network: grpc
   tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 未知 VLESS-10 | free-nodes
-  type: vless
-  server: 177.3.209.36
-  port: 443
-  udp: true
-  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
-  network: ws
-  tls: true
-  servername: se3.mmgse.dynv6.net
-  ws-opts:
-    path: /ws-direct-se3
-    headers:
-      Host: se3.mmgse.dynv6.net
+  servername: 138-124-86-230.sslip.io
 - name: 🇸🇪_瑞典
   type: ss
   server: 45.159.13.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  type: ss
-  server: 138.199.55.243
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -67,30 +43,23 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #3'
+- name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 未知 VLESS-10 | free-nodes
   type: vless
-  server: 138.124.86.230
-  port: 48115
+  server: 177.3.209.36
+  port: 443
   udp: true
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  network: grpc
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  network: ws
   tls: true
-  servername: 138-124-86-230.sslip.io
-- name: SE - zhuhai.uk
-  type: http
-  server: 77.221.136.60
-  port: 8443
-  udp: true
-- name: 🇬🇧_英国 (3)
-  type: vless
-  server: fi12.h1cloud.net
-  port: 25346
-  udp: true
-  uuid: eb49d7c0-b97f-470a-86eb-323587467980
-  network: tcp
-  tls: true
-  servername: cdn-fi.floweb.club
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w
-    short-id: f4b172a5760c2a5a
+  servername: se3.mmgse.dynv6.net
+  ws-opts:
+    path: /ws-direct-se3
+    headers:
+      Host: se3.mmgse.dynv6.net

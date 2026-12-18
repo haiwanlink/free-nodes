@@ -1,4 +1,24 @@
 proxies:
+- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  type: vless
+  server: 109.66.98.59
+  port: 443
+  udp: true
+  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
+  network: tcp
+  tls: true
+  servername: e9cc2et.se-p1.hopnode.icu
+  flow: xtls-rprx-vision
+- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  type: vless
+  server: 109.66.98.59
+  port: 443
+  udp: true
+  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
+  network: tcp
+  tls: true
+  servername: e9cc2et.se-p1.hopnode.icu
+  flow: xtls-rprx-vision
 - name: 🇳🇱_荷兰
   type: vless
   server: 109.66.98.59
@@ -51,6 +71,32 @@ proxies:
   reality-opts:
     public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
     short-id: 174f04d72624a174
+- name: 🇮🇱 以色列 | ISR
+  type: vless
+  server: 79.176.255.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇮🇱 以色列 | ISR
+  type: vless
+  server: 79.176.255.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - name: 🇮🇱[www.v2nodes.com] ss-IL-1625...
   type: ss
   server: 79.176.255.9
@@ -65,50 +111,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  type: vless
-  server: 109.66.98.59
-  port: 443
-  udp: true
-  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
-  network: tcp
-  tls: true
-  servername: e9cc2et.se-p1.hopnode.icu
-  flow: xtls-rprx-vision
-- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  type: vless
-  server: 109.66.98.59
-  port: 443
-  udp: true
-  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
-  network: tcp
-  tls: true
-  servername: e9cc2et.se-p1.hopnode.icu
-  flow: xtls-rprx-vision
-- name: 🇳🇱_荷兰 (4)
-  type: vless
-  server: 8d3887t.nl25.h1clayd.shop
-  port: 443
-  udp: true
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  network: tcp
-  tls: true
-  servername: 8d3887t.nl25.h1clayd.shop
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-- name: 🇳🇱_荷兰 (4)
-  type: vless
-  server: 8d3887t.nl25.h1clayd.shop
-  port: 443
-  udp: true
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  network: tcp
-  tls: true
-  servername: 8d3887t.nl25.h1clayd.shop
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
 - name: 🇦🇪[www.v2nodes.com] vless-AE-1...
   type: vless
   server: 95.174.68.188
@@ -135,7 +137,7 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- name: 以色列+V2CROSS.COM
+- name: NL - zhuhai.uk
   type: vless
   server: 5d0319t.nl7.h1clayd.click
   port: 443
@@ -143,11 +145,11 @@ proxies:
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   network: tcp
   tls: true
-  servername: 5d0319t.nl7.h1clayd.click
+  servername: ''
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
-- name: 以色列+V2CROSS.COM
+- name: NL - zhuhai.uk
   type: vless
   server: 5d0319t.nl7.h1clayd.click
   port: 443
@@ -155,33 +157,7 @@ proxies:
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   network: tcp
   tls: true
-  servername: 5d0319t.nl7.h1clayd.click
+  servername: ''
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
-- name: '🇦🇪[www.v2nodes.com] vless-AE-1... #1'
-  type: vless
-  server: 84.235.244.108
-  port: 22573
-  udp: true
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  network: ws
-  tls: false
-  servername: uae.unixzone.us
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
-- name: '🇦🇪[www.v2nodes.com] vless-AE-1... #1'
-  type: vless
-  server: 84.235.244.108
-  port: 22573
-  udp: true
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  network: ws
-  tls: false
-  servername: uae.unixzone.us
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us

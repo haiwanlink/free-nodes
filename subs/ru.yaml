@@ -1,13 +1,4 @@
 proxies:
-- name: RU VLESS-45 | free-nodes
-  type: vless
-  server: 5k7bjl.edge-assets.ru
-  port: 443
-  udp: true
-  uuid: 9f0831c9-913f-42b4-aa6b-fe0cd728a152
-  network: xhttp
-  tls: true
-  servername: 5k7bjl.edge-assets.ru
 - name: 未知 VLESS-22 | free-nodes
   type: vless
   server: 196.240.4.22
@@ -42,21 +33,12 @@ proxies:
   reality-opts:
     public-key: H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI
     short-id: 843f1527bf032568
-- name: 🇱🇹[www.v2nodes.com] vless-LT-1...
+- name: RU VLESS-45 | free-nodes
   type: vless
-  server: 45.15.179.54
+  server: 5k7bjl.edge-assets.ru
   port: 443
   udp: true
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  network: tcp
+  uuid: 9f0831c9-913f-42b4-aa6b-fe0cd728a152
+  network: xhttp
   tls: true
-  servername: bdc5a0t.lt4.h1clayd.click
-- name: '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
-  type: vless
-  server: 45.92.143.22
-  port: 443
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  network: tcp
-  tls: true
-  servername: 95e489t.pl17.hopnode.icu
+  servername: 5k7bjl.edge-assets.ru

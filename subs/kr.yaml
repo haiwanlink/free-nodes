@@ -1,18 +1,4 @@
 proxies:
-- name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  type: ss
-  server: 115.161.136.145
-  port: 10099
-  udp: true
-  cipher: chacha20-ietf-poly1305
-  password: '12242'
-- name: 🇰🇷_韩国 (6)
-  type: ss
-  server: 158.247.233.85
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇰🇷_韩国
   type: vmess
   server: 158.247.233.85
@@ -24,22 +10,9 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  udp: true
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  network: ws
-  tls: false
-  servername: ''
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-- name: 🇰🇷_韩国 (3)
+- name: 🇰🇷_韩国 (4)
   type: vmess
-  server: 158.247.225.206
+  server: 141.164.37.134
   port: 1270
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -48,16 +21,16 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: 🇰🇷_韩国 (2)
+- name: 🇰🇷_韩国 (6)
   type: ss
-  server: 141.164.37.134
+  server: 158.247.233.85
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇰🇷_韩国 (4)
+- name: 🇰🇷_韩国 (3)
   type: vmess
-  server: 141.164.37.134
+  server: 158.247.225.206
   port: 1270
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -77,3 +50,30 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
+- name: 🇰🇷_韩国 (2)
+  type: ss
+  server: 141.164.37.134
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  type: ss
+  server: 115.161.136.145
+  port: 10099
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: '12242'
+- name: 🇰🇷[www.v2nodes.com] vless-KR-1...
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  udp: true
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  tls: false
+  servername: ''
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
