@@ -26,15 +26,7 @@ proxies:
     path: /images
     headers:
       Host: zephyr-tw2.bpca2026.top
-- name: 🇹🇼_台湾 (8)
-  type: trojan
-  server: a04.taipeicitygovernment.com.ua
-  port: 3462
-  udp: true
-  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
-  sni: 45.32.28.232
-  skip-cert-verify: true
-- name: 🇹🇼_台湾 (10)
+- name: 台湾1|@ripaojiedian
   type: trojan
   server: zhilegelian444.bpca2026.top
   port: 443
@@ -42,3 +34,13 @@ proxies:
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   sni: zhilegelian444.bpca2026.top
   skip-cert-verify: true
+- name: TW - zhuhai.uk
+  type: anytls
+  server: a54ge.df6h451rh.xin
+  port: 443
+  udp: true
+- name: TW - zhuhai.uk 02
+  type: anytls
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  udp: true

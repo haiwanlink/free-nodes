@@ -1,18 +1,5 @@
 proxies:
-- name: 🇺🇦_乌克兰 (5)
-  type: vless
-  server: 173.242.63.235
-  port: 8443
-  udp: true
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-  network: ws
-  tls: true
-  servername: 1.proxy2.us.ci.
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: 1.proxy2.us.ci.
-- name: 🇺🇦_乌克兰 (6)
+- name: 🇺🇦_乌克兰 (4)
   type: ss
   server: 178.94.237.18
   port: 19999

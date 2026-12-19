@@ -1,137 +1,23 @@
 proxies:
-- name: 🇫🇷_法国 (9)
-  type: vless
-  server: 178.93.91.7
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇬🇧_英国 (17)
-  type: vless
-  server: 87.85.245.7
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇫🇷_法国 (7)
-  type: vmess
-  server: 178.93.91.6
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇫🇷_法国 (11)
-  type: vmess
-  server: 178.92.58.44
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: '🇫🇷[www.v2nodes.com] ss-FR-1626... #1'
-  type: ss
-  server: 178.92.58.36
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷_法国 (5)
-  type: vless
-  server: 31.57.109.126
-  port: 8443
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  servername: alphefedo7865.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
-- name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  type: ss
-  server: 172.99.189.142
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
-  type: ss
-  server: 167.17.64.175
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇫🇷 法国 | FRA #1'
-  type: vless
-  server: 23.162.152.101
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: 🇫🇷_法国 (10)
-  type: vmess
-  server: 38.109.228.61
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇫🇷_法国 (13)
-  type: vless
-  server: 38.109.228.130
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 🇫🇷_法国 (6)
+- name: 🇫🇷_法国
   type: ss
   server: 172.99.189.49
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷[www.v2nodes.com] ss-FR-1626...
-  type: ss
-  server: 167.17.64.87
-  port: 19999
+- name: '🏳[www.v2nodes.com] vless- #1'
+  type: vless
+  server: 62.210.91.2
+  port: 23576
   udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #2'
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  network: tcp
+  tls: false
+  servername: ''
+- name: 🇫🇷[www.v2nodes.com] ss-FR-1616...
   type: ss
-  server: 38.109.228.210
+  server: 23.162.152.22
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -150,53 +36,27 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
+- name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   type: ss
-  server: 167.17.64.22
+  server: 172.99.189.142
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🏳[www.v2nodes.com] vless- #1'
-  type: vless
-  server: 62.210.91.2
-  port: 23576
+- name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  type: ss
+  server: 167.17.64.175
+  port: 19999
   udp: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  network: tcp
-  tls: false
-  servername: ''
-- name: FR - zhuhai.uk
-  type: http
-  server: 87.98.174.157
-  port: 6103
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷[www.v2nodes.com] ss-FR-1626...
+  type: ss
+  server: 167.17.64.87
+  port: 19999
   udp: true
-- name: 🇫🇷_法国 (3)
-  type: vless
-  server: 51.75.27.43
-  port: 8443
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  servername: alphefedo7865.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
-- name: 🇫🇷_法国 (12)
-  type: vless
-  server: 38.109.228.61
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷[www.v2nodes.com] ss-FR-1625...
   type: ss
   server: 38.109.228.162
@@ -211,43 +71,56 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷[www.v2nodes.com] ss-FR-1616...
+- name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
   type: ss
-  server: 23.162.152.22
+  server: 167.17.64.22
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷_法国
+- name: 🇫🇷_法国 (2)
   type: vless
-  server: 169.58.216.193
-  port: 8443
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  servername: alphefedo7865.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
-- name: 🇫🇷_法国 (8)
-  type: ss
-  server: 38.109.228.61
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: FR - zhuhai.uk 03
-  type: http
-  server: 82.66.235.221
+  server: 147.90.14.132
   port: 443
   udp: true
-- name: FR - zhuhai.uk 02
-  type: http
-  server: 80.15.99.54
-  port: 8090
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+  network: ws
+  tls: true
+  servername: app-base-njw3ky.pages.dev
+  ws-opts:
+    path: /ws?ip=147.90.14.132:443
+    headers:
+      Host: app-base-njw3ky.pages.dev
+- name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #2'
+  type: ss
+  server: 38.109.228.210
+  port: 19999
   udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇫🇷 法国 | FRA #1'
+  type: vless
+  server: 23.162.152.101
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: 🇬🇧_英国 (24)
+  type: vless
+  server: 87.85.245.7
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - name: 🇫🇷[www.v2nodes.com] vless-FR-1...
   type: vless
   server: ov-france1.09vpn.com
@@ -261,3 +134,23 @@ proxies:
     path: /vless/
     headers:
       Host: ov-france1.09vpn.com
+- name: '🇫🇷[www.v2nodes.com] ss-FR-1626... #1'
+  type: ss
+  server: 178.92.58.36
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: DE VLESS-14 | free-nodes
+  type: vless
+  server: vde.b.qaz.it.com
+  port: 9543
+  udp: true
+  uuid: a47bfd8d-1bcd-4724-ac9e-caf6b04eb8e1
+  network: tcp
+  tls: true
+  servername: storage.yandexcloud.net
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf

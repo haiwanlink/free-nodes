@@ -1,28 +1,4 @@
 proxies:
-- name: 🇺🇸_美国 (168)
-  type: vmess
-  server: 185.204.92.6
-  port: 11371
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇺🇸_美国 (31)
-  type: vless
-  server: 23.94.67.209
-  port: 443
-  udp: true
-  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
-  network: ws
-  tls: true
-  servername: cj1-e06.pages.dev
-  ws-opts:
-    path: /fp=random
-    headers:
-      Host: cj1-e06.pages.dev
 - name: 🇮🇪 爱尔兰 | IRL
   type: vless
   server: 151.245.149.16
