@@ -13,20 +13,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇿_新西兰
-  type: ss
-  server: 151.241.36.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇿_新西兰
-  type: ss
-  server: 151.241.36.18
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 未知 VLESS-18 | free-nodes
   type: vless
   server: 196.242.10.64
@@ -51,3 +37,31 @@ proxies:
   reality-opts:
     public-key: 9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI
     short-id: 93dc5bd3c245edc3
+- name: 🇳🇿_新西兰
+  type: ss
+  server: 151.241.36.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇿_新西兰
+  type: ss
+  server: 151.241.36.18
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇿 新西兰 | NZL
+  type: ss
+  server: 151.241.36.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇿 新西兰 | NZL
+  type: ss
+  server: 151.241.36.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

@@ -1,4 +1,28 @@
 proxies:
+- name: 🇱🇻 拉脱维亚 | LVA
+  type: vmess
+  server: 87.82.206.6
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: ''
+- name: 🇱🇻_拉脱维亚 (2)
+  type: vless
+  server: 188.215.31.134
+  port: 8443
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  network: ws
+  tls: true
+  servername: alphefedo7865.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: alphefedo7865.pages.dev
 - name: 🇱🇻_拉脱维亚 (3)
   type: vless
   server: 31.57.27.38
@@ -15,19 +39,6 @@ proxies:
 - name: 🇱🇻_拉脱维亚
   type: vless
   server: 31.57.26.184
-  port: 8443
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  servername: alphefedo7865.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
-- name: 🇱🇻_拉脱维亚 (2)
-  type: vless
-  server: 188.215.31.134
   port: 8443
   udp: true
   uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b

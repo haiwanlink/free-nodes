@@ -1,25 +1,14 @@
 proxies:
-- name: 🇹🇼_台湾 (2)
+- name: 🇹🇼_台湾
   type: ss
-  server: 136.176.200.18
+  server: 136.176.200.9
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇼 台湾4|@ripaojiedian
-  type: vmess
-  server: 136.176.200.8
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇹🇼_台湾
+- name: 🇹🇼_台湾 (2)
   type: ss
-  server: 136.176.200.9
+  server: 136.176.200.18
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -37,24 +26,6 @@ proxies:
     path: /images
     headers:
       Host: zephyr-tw2.bpca2026.top
-- name: 🇹🇼_台湾 (10)
-  type: trojan
-  server: zhilegelian444.bpca2026.top
-  port: 443
-  udp: true
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-- name: SG - zhuhai.uk 02
-  type: anytls
-  server: taiji.lol
-  port: 34675
-  udp: true
-- name: TW - zhuhai.uk
-  type: anytls
-  server: er8u54dh.df6h451rh.xin
-  port: 443
-  udp: true
 - name: 🇹🇼_台湾 (8)
   type: trojan
   server: a04.taipeicitygovernment.com.ua
@@ -62,4 +33,12 @@ proxies:
   udp: true
   password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
   sni: 45.32.28.232
+  skip-cert-verify: true
+- name: 🇹🇼_台湾 (10)
+  type: trojan
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  udp: true
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: zhilegelian444.bpca2026.top
   skip-cert-verify: true

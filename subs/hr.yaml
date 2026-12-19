@@ -1,10 +1,5 @@
 proxies:
-- name: HR - zhuhai.uk
-  type: http
-  server: 154.47.29.174
-  port: 443
-  udp: true
-- name: '🏳[www.v2nodes.com] ss- #3'
+- name: 🇭🇷[www.v2nodes.com] ss-HR-1625...
   type: ss
   server: 82.47.142.9
   port: 19999

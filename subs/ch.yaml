@@ -1,28 +1,18 @@
 proxies:
-- name: 🇨🇭_瑞士
-  type: vless
-  server: 179.237.105.131
-  port: 8443
+- name: '🇨🇭 瑞士 | CHE #2'
+  type: ss
+  server: 178.94.213.18
+  port: 19999
   udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  servername: alphefedo7865.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
-- name: 🇨🇭 瑞士 | CHE 3
-  type: vmess
-  server: 23.166.88.92
-  port: 1270
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #8'
+  type: ss
+  server: 79.127.184.75
+  port: 19999
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇭_瑞士 (4)
   type: vless
   server: 178.94.213.7
@@ -36,9 +26,45 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇨🇭_瑞士 (3)
+- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #2'
   type: ss
-  server: 23.166.88.74
+  server: 79.127.184.118
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭_瑞士
+  type: vless
+  server: 179.237.105.131
+  port: 8443
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  network: ws
+  tls: true
+  servername: alphefedo7865.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: alphefedo7865.pages.dev
+- name: '🇨🇭[www.v2nodes.com] vless-CH-1... #1'
+  type: vless
+  server: 178.83.209.106
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: false
+  servername: ''
+- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #5'
+  type: ss
+  server: 23.166.88.147
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭[www.v2nodes.com] ss-CH-1615...
+  type: ss
+  server: 79.127.184.104
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -50,9 +76,34 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #2'
+- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #7'
   type: ss
-  server: 79.127.184.118
+  server: 186.190.215.207
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 | CHE
+  type: vmess
+  server: 178.83.209.114
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: ''
+- name: 🇨🇭_瑞士 (3)
+  type: ss
+  server: 23.166.88.74
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭[www.v2nodes.com] ss-CH-1625...
+  type: ss
+  server: 186.190.215.60
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -60,6 +111,13 @@ proxies:
 - name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #3'
   type: ss
   server: 23.166.88.65
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #4'
+  type: ss
+  server: 23.166.88.63
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -73,7 +131,18 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇭 瑞士 | CHE
   type: vmess
-  server: 178.83.209.42
+  server: 186.190.215.237
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇨🇭 瑞士 | CHE 3
+  type: vmess
+  server: 178.83.209.78
   port: 11371
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -82,48 +151,9 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: 🇨🇭 瑞士 | CHE 2
-  type: vmess
-  server: 23.166.88.7
-  port: 1270
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇨🇭[www.v2nodes.com] ss-CH-1625...
-  type: ss
-  server: 186.190.215.60
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #4'
-  type: ss
-  server: 23.166.88.63
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭[www.v2nodes.com] ss-CH-1615...
-  type: ss
-  server: 79.127.184.104
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #5'
-  type: ss
-  server: 23.166.88.147
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇭 瑞士 | CHE 4
   type: vmess
-  server: 186.190.215.240
+  server: 186.190.215.125
   port: 1270
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -132,9 +162,53 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: 🏳[www.v2nodes.com] ss-
+- name: 🇨🇭 瑞士 | CHE 5
+  type: vmess
+  server: 186.190.215.48
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇨🇭 瑞士 | CHE
+  type: vmess
+  server: 178.83.209.123
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: ''
+- name: 🇨🇭 瑞士 | CHE
+  type: vmess
+  server: 186.190.215.194
+  port: 1270
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: ''
+- name: 🇨🇭 瑞士 | CHE
+  type: vmess
+  server: 178.83.209.33
+  port: 11371
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  servername: ''
+- name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #1'
   type: ss
-  server: 186.190.215.207
+  server: 186.190.215.171
   port: 19999
   udp: true
   cipher: aes-256-gcm

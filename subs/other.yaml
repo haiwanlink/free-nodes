@@ -1,11 +1,4 @@
 proxies:
-- name: 🇲🇩[www.v2nodes.com] ss-MD-1625...
-  type: ss
-  server: 158.173.196.73
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇲_土库曼斯坦
   type: vmess
   server: 212.60.154.6
@@ -17,19 +10,20 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: 🇲🇩 摩尔多瓦 | MDA
-  type: vless
-  server: 158.173.196.80
-  port: 52014
+- name: 🇲🇩[www.v2nodes.com] ss-MD-1626...
+  type: ss
+  server: 158.173.196.82
+  port: 19999
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇲🇩[www.v2nodes.com] ss-MD-1625...
+  type: ss
+  server: 158.173.196.73
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇱[www.v2nodes.com] ss-AL-1490...
   type: ss
   server: 130.49.189.158
@@ -37,7 +31,7 @@ proxies:
   udp: true
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
+- name: 未知 VLESS-02 | free-nodes
   type: vless
   server: 196.196.148.227
   port: 443
@@ -46,6 +40,9 @@ proxies:
   network: tcp
   tls: true
   servername: 6d0d3ct.se5.h1clayd.shop
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
 - name: 🇸🇨_塞舌尔
   type: vless
   server: 196.196.148.187
@@ -59,12 +56,16 @@ proxies:
   reality-opts:
     public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
     short-id: 217d9020b82aa769
-- name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+- name: 俄罗斯+V2CROSS.COM
   type: vless
-  server: 196.196.148.85
+  server: 77.91.68.117
   port: 443
   udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: tcp
+  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
+  network: ws
   tls: true
-  servername: 5d0319t.nl7.h1clayd.click
+  servername: cf-1rm.pages.dev
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: cf-1rm.pages.dev

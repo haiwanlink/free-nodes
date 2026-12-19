@@ -23,9 +23,9 @@ proxies:
     path: /fp=random
     headers:
       Host: cj1-e06.pages.dev
-- name: '🇮🇪 爱尔兰 | IRL #1'
+- name: 🇮🇪 爱尔兰 | IRL
   type: vless
-  server: 151.245.149.7
+  server: 151.245.149.16
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -33,3 +33,6 @@ proxies:
   tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5

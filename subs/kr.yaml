@@ -1,40 +1,9 @@
 proxies:
-- name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  type: ss
-  server: 115.161.136.145
-  port: 10099
+- name: KR - zhuhai.uk
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
   udp: true
-  cipher: chacha20-ietf-poly1305
-  password: '12242'
-- name: 🇰🇷[www.v2nodes.com] vless-KR-1...
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  udp: true
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  network: ws
-  tls: false
-  servername: ''
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-- name: 🇰🇷_韩国 (3)
-  type: trojan
-  server: 01a.seoulcityhall.com.ua
-  port: 2051
-  udp: true
-  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
-  sni: 45.32.28.232
-  skip-cert-verify: true
-- name: 🇰🇷_韩国 (2)
-  type: trojan
-  server: 02a.seoulcitygovernment.com.ua
-  port: 2050
-  udp: true
-  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
-  sni: 45.32.28.232
-  skip-cert-verify: true
 - name: 免费VPN：tt.vg/FJOE2Mm
   type: vless
   server: 123.111.169.70
@@ -48,3 +17,44 @@ proxies:
     path: /
     headers:
       Host: cj1-e06.pages.dev
+- name: 🇰🇷[www.v2nodes.com] vless-KR-1...
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  udp: true
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  tls: false
+  servername: ''
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: KR - zhuhai.uk 02
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
+  udp: true
+- name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  type: ss
+  server: 115.161.136.145
+  port: 10099
+  udp: true
+  cipher: chacha20-ietf-poly1305
+  password: '12242'
+- name: 🇰🇷_韩国 (2)
+  type: trojan
+  server: 02a.seoulcitygovernment.com.ua
+  port: 2050
+  udp: true
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  sni: 45.32.28.232
+  skip-cert-verify: true
+- name: 🇰🇷_韩国 (3)
+  type: trojan
+  server: 01a.seoulcityhall.com.ua
+  port: 2051
+  udp: true
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  sni: 45.32.28.232
+  skip-cert-verify: true

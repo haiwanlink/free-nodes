@@ -1,11 +1,4 @@
 proxies:
-- name: 🇧🇩_孟加拉国
-  type: ss
-  server: 155.117.215.9
-  port: 19999
-  udp: true
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬_新加坡 (3)
   type: vless
   server: 178.83.114.34
@@ -19,9 +12,9 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇬_新加坡 (5)
+- name: 🇧🇩_孟加拉国
   type: ss
-  server: 158.173.142.9
+  server: 155.117.215.9
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -33,9 +26,9 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
   type: ss
-  server: 149.88.107.74
+  server: 149.88.107.47
   port: 19999
   udp: true
   cipher: aes-256-gcm
@@ -77,6 +70,13 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+- name: 🇸🇬_新加坡 (5)
+  type: ss
+  server: 158.173.142.9
+  port: 19999
+  udp: true
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬_新加坡 (6)
   type: ss
   server: 158.173.142.209
@@ -84,15 +84,6 @@ proxies:
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬[www.v2nodes.com] vless-SG-1...
-  type: vless
-  server: 149.88.106.72
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: false
-  servername: ''
 - name: 🇸🇬 16@exclavevpn
   type: hysteria2
   server: 66.42.62.253
@@ -101,34 +92,31 @@ proxies:
   password: ''
   sni: www.cloudflare.com
   skip-cert-verify: true
-- name: 🇸🇬_新加坡 (12)
-  type: hysteria2
-  server: 52.77.222.153
-  port: 10000
-  udp: true
-  password: ''
-  sni: sg-transit-1.nebulacloud.win
-  skip-cert-verify: true
-- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
   type: ss
-  server: 149.88.107.47
+  server: 149.88.107.74
   port: 19999
   udp: true
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: SG - zhuhai.uk
-  type: socks5
-  server: 66.80.2.252
-  port: 62000
+- name: 🇸🇬 新加坡 | SGP
+  type: vless
+  server: 178.83.114.61
+  port: 52014
   udp: true
-- name: 🇸🇬_新加坡 (2)
-  type: hysteria2
-  server: 52.77.222.153
-  port: 10000
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: SG - zhuhai.uk 02
+  type: http
+  server: 154.26.139.24
+  port: 443
   udp: true
-  password: ''
-  sni: sg-transit-1.nebulacloud.win
-  skip-cert-verify: true
 - name: 🇸🇬_新加坡
   type: vless
   server: 66.90.116.78
@@ -142,7 +130,7 @@ proxies:
   reality-opts:
     public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
     short-id: e148f71a25c7f167
-- name: '@OutlineReleasedKey #7'
+- name: '@OutlineReleasedKey #6'
   type: hysteria2
   server: 66.90.116.144
   port: 443
@@ -150,19 +138,8 @@ proxies:
   password: ''
   sni: app.streamru30.net
   skip-cert-verify: true
-- name: 🇭🇰[www.v2nodes.com] trojan-HK-...
-  type: trojan
-  server: f01.fzvip1.com
-  port: 27120
+- name: SG - zhuhai.uk
+  type: socks5
+  server: 66.80.2.252
+  port: 62000
   udp: true
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇰🇷[www.v2nodes.com] trojan-KR-...
-  type: trojan
-  server: f01.fzvip1.com
-  port: 27190
-  udp: true
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  sni: www.biliimg.com
-  skip-cert-verify: true
